@@ -1,4 +1,4 @@
-![Running in Ubuntu 17.04](https://drive.google.com/open?id=0B_bVtVGEBJLxbGRXSFJLOG5EZFU)
+![Running in Ubuntu 17.04](https://s3-us-west-2.amazonaws.com/nlloyd.share/Screenshot+from+2017-08-16+01-29-21.png)
 
 WiFi Sniffer v1.0
 
